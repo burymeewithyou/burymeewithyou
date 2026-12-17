@@ -5,7 +5,8 @@
 
 <p align="center"> $\color{#ADD8E6}{\text{𓊆ㅤguapoduo enjoyer + platonic aldoierㅤ𓊇}}$  
 
-<p align="center">  <img src="https://pbs.twimg.com/media/Gu8s5PcX0AAmDNH?format=jpg&name=large" width="800" />   
+<p align="center">  <img src="<img width="834" height="576" alt="image" src="https://github.com/user-attachments/assets/93748315-e879-4741-8d5a-50ab15ffa541" />
+" width="800" />   
 <p align="center"> 
 
 

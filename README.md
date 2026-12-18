@@ -1,7 +1,7 @@
 <p align="center">
   drawing by me ok im still finishing it ok
   <p align="center">
-  <a href="https://thechesapeakeripper.atabook.org/">ata</a>
+  <a href="https://thechesapeakeripper.atabook.org/">atabook</a>
 </p>
 <table align="center">
   <tr>
